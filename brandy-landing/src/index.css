@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Heebo';
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/heebo/v26/NGSpv5_NC0k9P_v6ZUCbLRAHxK1EiSysd0mm_00.woff2) format('woff2');
+}
+
+@theme {
+  --font-sans: 'Heebo', 'Helvetica Neue', Arial, sans-serif;
+  --font-display: 'Heebo', 'Helvetica Neue', Arial, sans-serif;
+  --color-brand-black: #0a0a0a;
+  --color-brand-white: #f5f5f0;
+  --color-brand-gray: #1a1a1a;
+  --color-brand-mid: #888;
+  --color-brand-light: #d4d4d4;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-brand-black);
+  color: var(--color-brand-white);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: var(--color-brand-white);
+  color: var(--color-brand-black);
+}
+
+input::placeholder {
+  color: var(--color-brand-mid);
+}
